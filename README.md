@@ -17,10 +17,10 @@ Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
 <br>
 Link to the Project Notebooks:<br>
-[Project 1 Chapter 1: Machine Learning Review](https://colab.research.google.com/drive/1ruDAFnA3pmt872EQ9nD4yDq3GH6OiSr3)<br>
+[Project 1 Chapter 1: Machine Learning Review](https://colab.research.google.com/drive/1F1M-6tMHPVITHsHxBJgC33gOLcRKbDWw)<br>
 [Project 2 Chapter 3: Classification](https://colab.research.google.com/drive/1NvAjB8T3ZRjGymheDihOJAwrDD-Btc_D)<br>
-[Project 3 Chapter 5: Support Vector Machines](https://colab.research.google.com/drive/1ArUyCUJaZTVj47sH93jhriVpQU6R3HuM)<br>
+[Project 3 Chapter 5: Support Vector Machines](https://colab.research.google.com/drive/1ruDAFnA3pmt872EQ9nD4yDq3GH6OiSr3)<br>
 [Project 4 Chapter 6: Decision Trees](https://colab.research.google.com/drive/17JiEhT4kAO8Bh_xv_HRYjwsLLTn-U_TZ)<br>
-[Project 5 Chapter 8: Dimensionality Reduction](https://colab.research.google.com/drive/1nF4j3tplOEzx7f4mmBQ3AvxN-2ZREOZo)<br>
-[Project 6 Chapter 10: Artificial Neural Networks](https://colab.research.google.com/drive/1tnv_EK5j3j6F9Gl5uZDmxAf6Wnrdx3RS)<br>
+[Project 5 Chapter 8: Dimensionality Reduction](https://colab.research.google.com/drive/14yEGlmiHKJS3UvyXYaOLKRCyCEIzJjBU)<br>
+[Project 6 Chapter 10: Artificial Neural Networks](https://colab.research.google.com/drive/1ArUyCUJaZTVj47sH93jhriVpQU6R3HuM)<br>
 [Project 7 Chapter 16: Natural Language Processing](https://colab.research.google.com/drive/1p12ka4h7AqbdUZUUVc4Bou6RFpGcili-)
